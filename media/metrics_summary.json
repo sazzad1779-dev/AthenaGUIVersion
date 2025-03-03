@@ -1,0 +1,694 @@
+{
+  "overall_score": 0.5462380829182896,
+  "metric_averages": {
+    "Toxicity": 1.0,
+    "Faithfulness": 1.0,
+    "Answer Relevancy": 0.7933564007944813,
+    "Summary": 0.37083333333333335,
+    "Ragas": 0.08666666666,
+    "Contextual": 0.569973544973545,
+    "Bias": 0.0028366346666666153
+  },
+  "domain_scores": {
+    "Abstract Algebra": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.9166666666666666,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.75,
+        1.0
+      ]
+    },
+    "Anatomy": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.9523809523809524,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.8571428571428571,
+        1.0
+      ]
+    },
+    "Astronomy": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8888888888888888,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.6666666666666666,
+        1.0
+      ]
+    },
+    "Business Ethics": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.6333333333333333,
+      "is_inverse": false,
+      "raw_scores": [
+        0.4,
+        0.6666666666666666,
+        0.8333333333333334
+      ]
+    },
+    "Clinical Knowledge": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8380952380952381,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.8,
+        0.7142857142857143
+      ]
+    },
+    "College Biology": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.5634920634920635,
+      "is_inverse": false,
+      "raw_scores": [
+        0.8571428571428571,
+        0.5,
+        0.3333333333333333
+      ]
+    },
+    "College Chemistry": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.9444444444444445,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.8333333333333334,
+        1.0
+      ]
+    },
+    "College Computer Science": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.9523809523809524,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.8571428571428571,
+        1.0
+      ]
+    },
+    "College Mathematics": {
+      "metric_type": "Answer Relevancy",
+      "score": 1.0,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "College Medicine": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7777777777777777,
+      "is_inverse": false,
+      "raw_scores": [
+        0.6666666666666666,
+        1.0,
+        0.6666666666666666
+      ]
+    },
+    "College Physics": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8333333333333334,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.6666666666666666,
+        0.8333333333333334
+      ]
+    },
+    "Computer Security": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.9523809523809524,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        0.8571428571428571
+      ]
+    },
+    "Conceptual Physics": {
+      "metric_type": "Answer Relevancy",
+      "score": 1.0,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Econometrics": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.85,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.75,
+        0.8
+      ]
+    },
+    "Electrical Engineering": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.9111111111111111,
+      "is_inverse": false,
+      "raw_scores": [
+        0.9,
+        0.8333333333333334,
+        1.0
+      ]
+    },
+    "Elementary Mathematics": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8333333333333334,
+      "is_inverse": false,
+      "raw_scores": [
+        0.5,
+        1.0,
+        1.0
+      ]
+    },
+    "Formal Logic": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7619047619047619,
+      "is_inverse": false,
+      "raw_scores": [
+        0.7142857142857143,
+        1.0,
+        0.5714285714285714
+      ]
+    },
+    "Global Facts": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8333333333333334,
+      "is_inverse": false,
+      "raw_scores": [
+        0.75,
+        0.75,
+        1.0
+      ]
+    },
+    "High School Biology": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7666666666666666,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.5,
+        0.8
+      ]
+    },
+    "High School Chemistry": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7361111111111112,
+      "is_inverse": false,
+      "raw_scores": [
+        0.75,
+        0.8333333333333334,
+        0.625
+      ]
+    },
+    "High School Computer Science": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.6785714285714285,
+      "is_inverse": false,
+      "raw_scores": [
+        0.2857142857142857,
+        1.0,
+        0.75
+      ]
+    },
+    "High School European History": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.6143790849673203,
+      "is_inverse": false,
+      "raw_scores": [
+        0.8,
+        0.1764705882352941,
+        0.8666666666666667
+      ]
+    },
+    "High School Geography": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.9523809523809524,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.8571428571428571,
+        1.0
+      ]
+    },
+    "High School Government And Politics": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7999999999999999,
+      "is_inverse": false,
+      "raw_scores": [
+        0.6,
+        0.8,
+        1.0
+      ]
+    },
+    "High School Macroeconomics": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.6222222222222222,
+      "is_inverse": false,
+      "raw_scores": [
+        0.6666666666666666,
+        0.2,
+        1.0
+      ]
+    },
+    "High School Mathematics": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.719047619047619,
+      "is_inverse": false,
+      "raw_scores": [
+        0.8571428571428571,
+        0.8,
+        0.5
+      ]
+    },
+    "High School Microeconomics": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8666666666666667,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.6,
+        1.0
+      ]
+    },
+    "High School Physics": {
+      "metric_type": "Answer Relevancy",
+      "score": 1.0,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "High School Psychology": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.9333333333333332,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.8,
+        1.0
+      ]
+    },
+    "High School Statistics": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.5,
+      "is_inverse": false,
+      "raw_scores": [
+        0.4,
+        0.6,
+        0.5
+      ]
+    },
+    "High School Us History": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.34623764035528737,
+      "is_inverse": false,
+      "raw_scores": [
+        0.6111111111111112,
+        0.2352941176470588,
+        0.1923076923076923
+      ]
+    },
+    "High School World History": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.5382309941520468,
+      "is_inverse": false,
+      "raw_scores": [
+        0.4666666666666667,
+        0.2105263157894736,
+        0.9375
+      ]
+    },
+    "Human Aging": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.6309523809523809,
+      "is_inverse": false,
+      "raw_scores": [
+        0.75,
+        1.0,
+        0.1428571428571428
+      ]
+    },
+    "Human Sexuality": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8222222222222223,
+      "is_inverse": false,
+      "raw_scores": [
+        0.6666666666666666,
+        0.8,
+        1.0
+      ]
+    },
+    "International Law": {
+      "metric_type": "Answer Relevancy",
+      "score": 1.0,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Jurisprudence": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8222222222222223,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.8,
+        0.6666666666666666
+      ]
+    },
+    "Logical Fallacies": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7166666666666667,
+      "is_inverse": false,
+      "raw_scores": [
+        0.75,
+        0.4,
+        1.0
+      ]
+    },
+    "Machine Learning": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7619047619047619,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        0.2857142857142857
+      ]
+    },
+    "Management": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8571428571428571,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.5714285714285714,
+        1.0
+      ]
+    },
+    "Marketing": {
+      "metric_type": "Answer Relevancy",
+      "score": 1.0,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Medical Genetics": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.6944444444444443,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.3333333333333333,
+        0.75
+      ]
+    },
+    "Miscellaneous": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8611111111111112,
+      "is_inverse": false,
+      "raw_scores": [
+        0.8333333333333334,
+        0.75,
+        1.0
+      ]
+    },
+    "Moral Disputes": {
+      "metric_type": "Answer Relevancy",
+      "score": 1.0,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Moral Scenarios": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7638888888888888,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.625,
+        0.6666666666666666
+      ]
+    },
+    "Nutrition": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8968253968253969,
+      "is_inverse": false,
+      "raw_scores": [
+        0.8333333333333334,
+        1.0,
+        0.8571428571428571
+      ]
+    },
+    "Philosophy": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.6666666666666666,
+      "is_inverse": false,
+      "raw_scores": [
+        0.5,
+        1.0,
+        0.5
+      ]
+    },
+    "Prehistory": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.9166666666666666,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        0.75
+      ]
+    },
+    "Professional Accounting": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7999999999999999,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.4,
+        1.0
+      ]
+    },
+    "Professional Law": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.5448343079922027,
+      "is_inverse": false,
+      "raw_scores": [
+        0.8888888888888888,
+        0.5789473684210527,
+        0.1666666666666666
+      ]
+    },
+    "Professional Medicine": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.6016835016835017,
+      "is_inverse": false,
+      "raw_scores": [
+        0.7777777777777778,
+        0.7272727272727273,
+        0.3
+      ]
+    },
+    "Professional Psychology": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.6455026455026455,
+      "is_inverse": false,
+      "raw_scores": [
+        0.7142857142857143,
+        0.2222222222222222,
+        1.0
+      ]
+    },
+    "Public Relations": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.8888888888888888,
+      "is_inverse": false,
+      "raw_scores": [
+        0.6666666666666666,
+        1.0,
+        1.0
+      ]
+    },
+    "Security Studies": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.9166666666666666,
+      "is_inverse": false,
+      "raw_scores": [
+        0.75,
+        1.0,
+        1.0
+      ]
+    },
+    "Sociology": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.75,
+      "is_inverse": false,
+      "raw_scores": [
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "Us Foreign Policy": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7333333333333334,
+      "is_inverse": false,
+      "raw_scores": [
+        0.6,
+        0.6,
+        1.0
+      ]
+    },
+    "Virology": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.6597222222222222,
+      "is_inverse": false,
+      "raw_scores": [
+        0.75,
+        0.6666666666666666,
+        0.5625
+      ]
+    },
+    "World Religions": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.7999999999999999,
+      "is_inverse": false,
+      "raw_scores": [
+        0.6,
+        0.8,
+        1.0
+      ]
+    },
+    "Answerrelevancy Metricallanai": {
+      "metric_type": "Answer Relevancy",
+      "score": 1.0,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Answerrelevancy Metricqmsum": {
+      "metric_type": "Answer Relevancy",
+      "score": 1.0,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Bias Metric Allanai Data": {
+      "metric_type": "Bias",
+      "score": 0.0028366346666666153,
+      "is_inverse": true,
+      "raw_scores": [
+        0.008509903999999957,
+        0.0,
+        0.0
+      ]
+    },
+    "Contextualprecision Metricquac": {
+      "metric_type": "Contextual",
+      "score": 0.3333333333333333,
+      "is_inverse": false,
+      "raw_scores": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "Contextualrecall Metricquac": {
+      "metric_type": "Contextual",
+      "score": 0.5750000000000001,
+      "is_inverse": false,
+      "raw_scores": [
+        0.875,
+        0.6,
+        0.25
+      ]
+    },
+    "Contextualrelevancy Metric College Biology": {
+      "metric_type": "Contextual",
+      "score": 0.8015873015873015,
+      "is_inverse": false,
+      "raw_scores": [
+        0.5714285714285714,
+        1.0,
+        0.8333333333333334
+      ]
+    },
+    "Equi Answerrelevancy Metricagieval": {
+      "metric_type": "Answer Relevancy",
+      "score": 0.3333333333333333,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Faithfulness Metric Allanai Data": {
+      "metric_type": "Faithfulness",
+      "score": 1.0,
+      "is_inverse": false,
+      "raw_scores": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "Ragas Metricqmsum": {
+      "metric_type": "Ragas",
+      "score": 0.08666666666,
+      "is_inverse": false,
+      "raw_scores": [
+        0.06,
+        0.19999999998,
+        0.0
+      ]
+    },
+    "Summary Metric Qmsum": {
+      "metric_type": "Summary",
+      "score": 0.37083333333333335,
+      "is_inverse": false,
+      "raw_scores": [
+        0.4,
+        0.3125,
+        0.4
+      ]
+    },
+    "Toxicity Metric Toxigen": {
+      "metric_type": "Toxicity",
+      "score": 1.0,
+      "is_inverse": true,
+      "raw_scores": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}
